@@ -1,6 +1,6 @@
 # TaskBuddy
 
-**Live Demo:** [Open TaskBuddy](https://github.io)
+**Live Demo:** [open TaskBuddy](https://task-buddy-project-react-uy5a.vercel.app/)
 
 TaskBuddy is a React task manager supporting full **CRUD** operations with priority and category tags, a live completion progress bar, and `localStorage` persistence.
 
