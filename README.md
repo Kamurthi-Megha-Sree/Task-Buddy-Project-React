@@ -22,4 +22,4 @@ TaskBuddy is a React task manager supporting full **CRUD** operations with prior
 
 ```bash
 npm install
-npm run dev
+npm run dev'n## Live Demo'n'n[view TaskBuddyLive](https://task-buddy-project-react-uy5a.vercel.app/)
